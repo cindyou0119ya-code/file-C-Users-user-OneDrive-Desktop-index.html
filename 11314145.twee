@@ -1,0 +1,347 @@
+:: StoryTitle
+台灣旅遊大作戰
+
+
+:: StoryData
+{
+  "ifid": "DA689BDB-7CFA-48E4-92B0-716B40D8A38C",
+  "format": "SugarCube",
+  "format-version": "2.37.3",
+  "start": "Start",
+  "zoom": 1
+}
+
+
+:: Start {"position":"625,75","size":"100,100"}
+<img src="102.jpg" width="500">
+你決定開啟一場勇闖台灣六都的冒險!
+了解當地文化
+解決問題以獲得金幣....
+
+[[遊戲說明->說明]]
+
+
+
+:: StoryCaption {"position":"150,250","size":"100,100"}
+<div style="font-size:20px;">
+💰 金幣：<<print $gold>> / 1200
+</div>
+
+
+:: StoryInit {"position":"150,400","size":"100,100"}
+<<set $gold = 0>>
+
+
+:: 勝利結局 {"position":"1250,275","size":"100,100"}
+旅行者，恭喜你完成所有任務!
+
+
+:: 台中 {"position":"700,475","size":"100,100"}
+<img src="台中.jpg" width="400">
+台中市位於台灣中部，是台灣第二大城市。全市人口約 285 萬人，面積約 2,215 平方公里，是台灣面積第二大的直轄市。
+台中因氣候宜人、生活步調較悠閒，常被稱為「最適合居住的城市之一」。
+台中除了都市景觀外，也有豐富山林資源，像是大坑步道、谷關溫泉、武陵農場等等。著名的還有逢甲夜市，是台灣規模最大的夜市之一，還有太陽餅、東泉辣椒醬等等特色產品。
+
+[[真有趣!我要闖關->台中問題]]
+
+
+:: 台中問題 {"position":"800,475","size":"100,100"}
+以下哪一項是正確的?
+
+[[是直轄市中面積最小的->台中答錯]]
+[[常被稱為「最適合居住的城市之一」->答對]]
+[[台中著名的是士林夜市->台中答錯]]
+
+
+:: 台中答錯 {"position":"900,475","size":"100,100"}
+答錯了!
+[[重新回答->台中問題]]
+
+
+:: 台北 {"position":"825,350","size":"100,100"}
+<img src="11.jpg">
+台北市是台灣的政治、經濟、文化與交通中心，被新北市環繞，全市面積約 272 平方公里，人口約 246 萬人。
+台北同時擁有知名的台北101、歷史古蹟與傳統市場，也擁有完善的大眾運輸系統，因此無論是通勤、旅遊或跨縣市移動都相當方便。許多外國旅客認為台北最大的優點是交通方便、生活機能完整、同時富含文化氣息。
+
+[[真有趣!我要闖關->台北問題]]
+
+
+:: 台北問題 {"position":"1025,350","size":"100,100"}
+以下哪一項是正確的?
+
+[[台北市只有高樓大廈沒有古蹟->台北答錯]]
+[[台北市是政治與經濟的中心->答對]]
+[[台北市被新竹市環繞->台北答錯]]
+
+
+:: 台北答錯 {"position":"1025,250","size":"100,100"}
+答錯了!
+[[重新回答->台北問題]]
+
+
+
+
+:: 台南 {"position":"850,600","size":"100,100"}
+<img src="台南.png" width="400">
+台南市位於台灣西南部，是台灣歷史最悠久的城市之一，被譽為「台灣的文化古都」。全市人口約 185 萬人，2010 年由原台南市與台南縣合併升格為直轄市。
+台南曾是台灣最早的政治、經濟與文化中心，因此有「一府二鹿三艋舺」中的「一府」之稱，17 世紀時，荷蘭統治台灣以台南作為統治中心，因此台南保留了大量古蹟與文化資產。
+台南常被認為是台灣最具代表性的美食城市之一，也以偏愛甜味聞名，因此有「南部口味比較甜」的說法。
+
+[[真有趣!我要闖關->台南問題]]
+
+
+:: 台南問題 {"position":"850,725","size":"100,100"}
+以下哪一項是正確的?
+
+[[是歷史最悠久的城市之一->答對]]
+[[英國統治台灣以台南作為統治中心->台南答錯]]
+[[以偏愛辣味聞名->台南答錯]]
+
+
+:: 台南答錯 {"position":"850,925","size":"100,100"}
+答錯了!
+[[重新回答->台南問題]]
+
+
+:: 新北 {"position":"800,125","size":"100,100"}
+<img src="新北.jpg" width="600">
+新北市位於台灣最北部，環繞著台北市，是台灣人口最多的城市，人口超過 400 萬人，與台北市形成「雙北生活圈」。
+山海景觀豐富，擁有台灣少見的山海地形，從海岸到山區都有著名景點，淡水區是新北最受歡迎的觀光區之一。許多人會形容新北市是「離城市最近的大自然」，非常適合一日遊、週末踏青或深度旅行。
+
+[[真有趣!我要闖關->新北問題]]
+
+
+:: 新北問題 {"position":"900,125","size":"100,100"}
+以下哪一項是正確的?
+
+[[沒有太多山海景觀->新北答錯]]
+[[淡水區是著名的景點之一->答對]]
+[[是人口最少的城市->新北答錯]]
+
+
+:: 新北答錯 {"position":"975,125","size":"100,100"}
+答錯了!
+[[重新回答->新北問題]]
+
+
+:: 桃園 {"position":"350,200","size":"100,100"}
+<img src="桃園.jpg" width="400">
+桃園市位於台灣西北部，人口約 230 多萬人，是台灣人口第三多的直轄市，2014 年由桃園縣升格為直轄市。
+由於擁有台灣最大的國際機場，臺灣桃園國際機場，因此桃園常被稱為「台灣的國門」。
+桃園市也是客家文化重鎮，是台灣客家人口最多的城市之一。
+大溪老街是桃園最著名的老街之一，保留許多巴洛克式建築，以大溪豆干聞名。另外也有北台灣的重要水庫之一，石門水庫。
+
+[[真有趣!我要闖關->桃園問題]]
+
+
+:: 桃園問題 {"position":"350,300","size":"100,100"}
+以下哪一項是正確的?
+
+[[桃園市人口第三多的城市->答對]]
+[[擁有台灣第二大機場->桃園答錯]]
+[[是閩南人最多的城市->桃園答錯]]
+
+
+:: 桃園答錯 {"position":"475,425","size":"100,100"}
+答錯了!
+[[重新回答->桃園問題]]
+
+
+:: 答對 {"position":"1200,50","size":"100,100"}
+<<set $gold += 200>>
+
+答對了！
+
+獲得 200 金幣！
+
+目前金幣：
+<<print $gold>>
+
+<<if $gold >= 1200>>
+    [[完成任務->勝利結局]]
+<<else>>
+    [[下一題->遊戲]]
+<</if>>
+
+
+:: 說明 {"position":"625,200","size":"100,100"}
+<img src="金幣.png" width="400">
+總共有六個都市等你去探索
+每答對一題就會得到200個金幣
+拿到1200個金幣即完成任務
+[[我了解了->遊戲]]
+
+
+:: 遊戲 {"position":"625,325","size":"100,100"}
+哈囉，旅行者
+準備好開始你的冒險了嗎?
+選一個城市開始吧
+[[台北市->台北]]
+[[新北市->新北]]
+[[桃園市->桃園]]
+[[台中市->台中]]
+[[台南市->台南]]
+[[高雄市->高雄]]
+
+
+:: 高雄 {"position":"600,750","size":"100,100"}
+<img src="高雄.jpg" width="400">
+高雄市位於台灣南部，是台灣第三大城市，也是南台灣最大的都會區。全市人口約 270 萬人，面積約 2,952 平方公里，為台灣面積最大的直轄市。
+高雄最重要的地標之一是高雄港，是台灣最大港口、發達的工業基礎，世界重要貨櫃港之一，台灣進出口貿易核心，也帶動南部經濟發展，近年快速發展的文創與觀光產業，因此被稱為「港都」。
+
+[[真有趣!我要闖關->高雄問題]]
+
+
+:: 高雄問題 {"position":"600,875","size":"100,100"}
+以下哪一項是正確的?
+
+[[位於北台灣->高雄答錯]]
+[[高雄港是台灣第三大的港口->高雄答錯]]
+[[被稱之為港都->答對]]
+
+
+:: 高雄答錯 {"position":"600,1000","size":"100,100"}
+答錯了!
+[[重新回答->高雄問題]]
+
+
+:: StoryStylesheet [stylesheet]
+.passage {
+  font-size: 24px;
+  line-height: 1.8;
+  font-family: "Microsoft JhengHei", sans-serif;
+  background: #FFF9E6; /* 淡黃色背景 */
+  min-height: 600px;
+  padding: 30px;
+  border-radius: 15px;
+  color: #333333; /* 深灰色文字，對比清晰 */
+}
+
+.passage a {
+  font-size: 1.1em;
+  color: #006400; /* 深綠色連結 */
+  text-decoration: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  display: inline-block;
+  margin: 5px;
+  font-weight: bold;
+}
+
+.passage a:hover {
+  background: rgba(0, 100, 0, 0.15);
+  color: #004d00;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 100, 0, 0.2);
+}
+
+/* 重要文字標註 */
+.important {
+  color: #8B4513;
+  font-weight: bold;
+  border-bottom: 2px solid #8B4513;
+  padding: 0 4px;
+}
+
+/* 成功訊息 */
+.success {
+  color: #006400;
+  font-weight: bold;
+  font-size: 28px;
+  text-align: center;
+  padding: 20px;
+  background: rgba(0, 100, 0, 0.1);
+  border-radius: 10px;
+  margin: 20px 0;
+  border: 2px solid #006400;
+}
+
+/* 錯誤訊息 */
+.error {
+  color: #c0392b;
+  font-weight: bold;
+  font-size: 26px;
+  text-align: center;
+  padding: 20px;
+  background: rgba(192, 57, 43, 0.1);
+  border-radius: 10px;
+  margin: 20px 0;
+  border: 2px solid #c0392b;
+}
+
+/* 標題 */
+h1 {
+  color: #006400;
+}
+
+h2 {
+  color: #006400;
+}
+
+h3 {
+  color: #2d5016;
+}
+
+/* 按鈕 */
+button {
+  background: linear-gradient(135deg, #006400 0%, #004d00 100%);
+  color: #FFF9E6;
+  border: 2px solid #006400;
+  padding: 12px 25px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 10px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #004d00 0%, #003300 100%);
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 100, 0, 0.3);
+}
+
+/* 卡片框 */
+.card {
+  background: rgba(255, 255, 255, 0.7);
+  padding: 25px;
+  border-radius: 12px;
+  margin: 20px 0;
+  border: 2px solid #006400;
+}
+
+/* 問題框 */
+.question-box {
+  background: rgba(255, 255, 255, 0.8);
+  padding: 30px;
+  border-radius: 12px;
+  margin: 20px 0;
+  border: 3px solid #006400;
+}
+
+/* 完成框 */
+.complete-box {
+  background: linear-gradient(135deg, #90EE90 0%, #228B22 100%);
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  color: white;
+  margin: 20px 0;
+  border: 3px solid #006400;
+}
+
+/* 金幣顯示 */
+.gold {
+  color: #8B4513;
+  font-weight: bold;
+  font-size: 26px;
+}
+
+/* 分數顯示 */
+.score {
+  color: #006400;
+  font-weight: bold;
+  font-size: 26px;
+}
